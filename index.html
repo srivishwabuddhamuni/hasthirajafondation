@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2c">
+  <meta name="description" content="විශ්ව බුද්ධ හස්තිරාජ පදනම සමඟ අලි ඇතුන්ගේ ආරක්ෂාවට සහ මිනිස්-අලි සහජීවනයට දායක වන්න.">
+  <title>විශ්ව බුද්ධ හස්තිරාජ පදනම | දායකත්වය</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #123b2c;
+      --green2: #1d5a40;
+      --gold: #d8b45b;
+      --cream: #fbf8ef;
+      --ink: #203129;
+      --muted: #68756d;
+      --white: #fff;
+      --line: #e8e4d8;
+      --shadow: 0 18px 50px rgba(19, 48, 35, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--cream);
+      font-family: "Noto Sans Sinhala", sans-serif; line-height: 1.8;
+    }
+    a { color: inherit; }
+    .topbar { background: var(--green); color: #fff; padding: 10px 20px; text-align: center; font-size: 13px; }
+    header {
+      background: linear-gradient(135deg, rgba(18,59,44,.98), rgba(29,90,64,.94));
+      color: #fff; padding: 24px 20px 76px; position: relative; overflow: hidden;
+    }
+    header::after {
+      content: "🐘"; position: absolute; right: max(3vw, 20px); bottom: -40px;
+      font-size: clamp(130px, 24vw, 280px); opacity: .09; filter: grayscale(1);
+    }
+    .nav, .hero, main, footer .inner { width: min(1080px, 100% - 36px); margin: auto; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; }
+    .brand-mark {
+      width:48px; height:48px; border:1px solid rgba(216,180,91,.8); border-radius:50%;
+      display:grid; place-items:center; font-size:25px; color:var(--gold);
+    }
+    .nav a { text-decoration:none; border:1px solid rgba(255,255,255,.45); border-radius:30px; padding:8px 17px; font-size:13px; }
+    .hero { padding-top:66px; position:relative; z-index:1; }
+    .eyebrow { color:var(--gold); font-size:13px; font-weight:700; letter-spacing:.4px; }
+    h1 { font-size:clamp(30px, 5vw, 54px); line-height:1.35; margin:12px 0 18px; max-width:760px; }
+    .hero p { max-width:720px; color:rgba(255,255,255,.86); font-size:16px; margin:0 0 26px; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0;
+      border-radius:30px; padding:12px 22px; font:700 14px inherit; font-family:inherit;
+      text-decoration:none; cursor:pointer; transition:.2s;
+    }
+    .btn-gold { background:var(--gold); color:#1d2d23; }
+    .btn-gold:hover { transform:translateY(-2px); box-shadow:0 8px 22px #0002; }
+    main { padding:48px 0 70px; }
+    .intro { text-align:center; max-width:760px; margin:0 auto 34px; }
+    .intro h2, .section-title { color:var(--green); font-size:clamp(23px, 3vw, 31px); line-height:1.5; margin:0 0 12px; }
+    .intro p { color:var(--muted); margin:0; }
+    .purpose-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:30px 0 48px; }
+    .purpose {
+      background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px;
+      box-shadow:0 8px 25px rgba(19,48,35,.04);
+    }
+    .purpose .emoji { font-size:27px; }
+    .purpose h3 { font-size:16px; color:var(--green); margin:8px 0 4px; }
+    .purpose p { color:var(--muted); font-size:13px; margin:0; }
+    .donate-layout { display:grid; grid-template-columns:1.05fr .95fr; gap:22px; align-items:start; }
+    .panel { background:#fff; border:1px solid var(--line); border-radius:20px; padding:clamp(20px, 4vw, 32px); box-shadow:var(--shadow); }
+    .panel h2 { color:var(--green); font-size:22px; margin:0 0 8px; }
+    .sub { color:var(--muted); font-size:13px; margin:0 0 22px; }
+    .bank-row { padding:13px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; align-items:center; }
+    .bank-row:last-of-type { border-bottom:0; }
+    .bank-label { color:var(--muted); font-size:13px; }
+    .bank-value { font-size:14px; font-weight:700; text-align:right; overflow-wrap:anywhere; }
+    .copy {
+      border:1px solid #d9e3dc; background:#f4f8f4; color:var(--green); border-radius:8px;
+      padding:5px 9px; font:600 11px inherit; font-family:inherit; cursor:pointer; white-space:nowrap;
+    }
+    .account-note { background:#fff8e7; border-left:4px solid var(--gold); padding:12px 14px; margin-top:18px; border-radius:8px; color:#66552d; font-size:12px; }
+    .steps { display:grid; gap:14px; margin-top:20px; }
+    .step { display:flex; gap:13px; align-items:flex-start; }
+    .step-num { flex:0 0 30px; height:30px; border-radius:50%; background:#eaf2eb; color:var(--green); display:grid; place-items:center; font-weight:800; }
+    .step strong { display:block; color:var(--green); font-size:14px; }
+    .step span { display:block; color:var(--muted); font-size:12px; }
+    .receipt { margin-top:25px; padding-top:20px; border-top:1px solid var(--line); }
+    .receipt label { display:block; font-size:13px; font-weight:700; margin-bottom:8px; }
+    input[type=file] { width:100%; padding:12px; background:#f8faf7; border:1px dashed #b9c9bd; border-radius:10px; font-family:inherit; font-size:12px; }
+    .file-note, #fileName { color:var(--muted); font-size:11px; margin:8px 0 0; overflow-wrap:anywhere; }
+    .thankyou { margin-top:28px; text-align:center; background:linear-gradient(135deg,#123b2c,#1d5a40); color:#fff; border-radius:20px; padding:30px 20px; }
+    .thankyou .heart { font-size:30px; }
+    .thankyou h2 { color:var(--gold); margin:5px 0; font-size:23px; }
+    .thankyou p { max-width:680px; margin:0 auto; font-size:13px; color:rgba(255,255,255,.85); }
+    footer { background:#0d2c21; color:rgba(255,255,255,.72); padding:25px 0; text-align:center; font-size:11px; }
+    footer strong { color:var(--gold); }
+    #toast { position:fixed; bottom:22px; left:50%; transform:translate(-50%,20px); background:#172f24; color:white; padding:10px 18px; border-radius:30px; font-size:12px; opacity:0; pointer-events:none; transition:.25s; z-index:10; }
+    #toast.show { opacity:1; transform:translate(-50%,0); }
+    @media(max-width:760px) {
+      .purpose-grid { grid-template-columns:1fr; }
+      .donate-layout { grid-template-columns:1fr; }
+      .hero { padding-top:48px; }
+      .nav a { padding:6px 12px; }
+    }
+    @media(max-width:420px) {
+      .brand { font-size:12px; }
+      .brand-mark { width:40px; height:40px; }
+      .bank-row { align-items:flex-start; }
+      .bank-value { font-size:12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">අලි ඇතුන්ගේ ජීවිත සුරකිමු · මිනිස්-අලි සහජීවනය ගොඩනගමු</div>
+  <header>
+    <nav class="nav">
+      <div class="brand"><div class="brand-mark">🐘</div><span>විශ්ව බුද්ධ<br>හස්තිරාජ පදනම</span></div>
+      <a href="#donate">දායක වන්න</a>
+    </nav>
+    <section class="hero">
+      <div class="eyebrow">කරුණාවෙන් පිරුණු දායකත්වයක්</div>
+      <h1>අලි ඇතුන්ගේ හෙට දවස සුරක්ෂිත කරමු.</h1>
+      <p>අසරණ වනජීවීන්ගේ ආරක්ෂාව, අලි-මිනිස් සහජීවනය සහ සත්ව අයිතිවාසිකම් වෙනුවෙන් සිදුකරන අපගේ කාර්යයට ඔබගේ දායකත්වය ශක්තියකි. ඔබ ලබාදෙන සෑම සහයෝගයක්ම වගකීමෙන් සහ අරමුණක් ඇතිව භාවිත කිරීමට අපි කැපවෙමු.</p>
+      <a class="btn btn-gold" href="#donate">❤️ දැන් දායක වන්න</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>ඔබගේ දායකත්වය වැදගත් වන්නේ ඇයි?</h2>
+      <p>වන අලි සහ අනෙකුත් සතුන් මුහුණදෙන අනතුරු, තුවාල සහ ජීවිත අවදානම් පිළිබඳව අවධානය යොමු කරමින්, මිනිසා සහ වනජීවීන් අතර සාමකාමී සහජීවනයක් ඇති කිරීම අපගේ අරමුණයි.</p>
+    </section>
+
+    <section class="purpose-grid" aria-label="අපගේ අරමුණු">
+      <article class="purpose"><div class="emoji">🐘</div><h3>අලි ඇතුන්ගේ ආරක්ෂාව</h3><p>අනතුරට හෝ පීඩාවට පත්වන අලි ඇතුන් පිළිබඳව සොයාබලා ආරක්ෂාව වෙනුවෙන් හඬ නැගීම.</p></article>
+      <article class="purpose"><div class="emoji">🌿</div><h3>සහජීවනය සහ දැනුවත් කිරීම</h3><p>මිනිස්-අලි ගැටුම අවම කිරීම සහ වනජීවී සංරක්ෂණය පිළිබඳ ජනතාව දැනුවත් කිරීම.</p></article>
+      <article class="purpose"><div class="emoji">🤝</div><h3>සත්ව සුබසාධනය</h3><p>සතුන්ගේ ජීවිත හා අයිතිවාසිකම් වෙනුවෙන් වගකීමෙන් කටයුතු කිරීම සහ සහයෝගය ගොඩනැගීම.</p></article>
+    </section>
+
+    <section id="donate">
+      <div class="intro">
+        <h2>ඔබගේ දායකත්වය ලබාදෙන්න</h2>
+        <p>පහත බැංකු ගිණුමට ඔබට හැකි ඕනෑම මුදලක් තැන්පත් කර අපගේ කාර්යයට සහය වන්න.</p>
+      </div>
+      <div class="donate-layout">
+        <div class="panel">
+          <h2>🏦 බැංකු ගිණුම් විස්තර</h2>
+          <p class="sub">බැංකු මාරු කිරීමක් හෝ තැන්පතුවක් සිදු කිරීම සඳහා.</p>
+          <div class="bank-row"><div class="bank-label">ගිණුමේ නම</div><div class="bank-value">HOLY LAND (PVT) LIMITED <button class="copy" data-copy="HOLY LAND (PVT) LIMITED">පිටපත්</button></div></div>
+          <div class="bank-row"><div class="bank-label">බැංකුව</div><div class="bank-value">Sampath Bank PLC <button class="copy" data-copy="Sampath Bank PLC">පිටපත්</button></div></div>
+          <div class="bank-row"><div class="bank-label">ගිණුම් අංකය</div><div class="bank-value">007110007056 <button class="copy" data-copy="007110007056">පිටපත්</button></div></div>
+          <div class="bank-row"><div class="bank-label">SWIFT / BIC</div><div class="bank-value">BSAMLKLX <button class="copy" data-copy="BSAMLKLX">පිටපත්</button></div></div>
+          <div class="bank-row"><div class="bank-label">ශාඛාව</div><div class="bank-value">බැංකුවෙන් තහවුරු කරන්න</div></div>
+          <div class="account-note">වැදගත්: දායකත්වය ලබාදීමට පෙර ගිණුම් විස්තර ඔබගේ බැංකුව සමඟ තහවුරු කරගන්න. ජාත්‍යන්තර මුදල් හුවමාරුවකදී ශාඛා විස්තර සහ අමතර තොරතුරු Sampath Bank වෙතින් තහවුරු කරගන්න.</div>
+        </div>
+
+        <div class="panel">
+          <h2>දායකත්වය ලබාදෙන ආකාරය</h2>
+          <p class="sub">පහසු පියවර තුනක් පමණයි.</p>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div><strong>බැංකු ගිණුමට මුදල් තැන්පත් කරන්න</strong><span>ඔබට හැකි මුදලක් ඉහත ගිණුමට බැර කරන්න.</span></div></div>
+            <div class="step"><div class="step-num">2</div><div><strong>ගෙවීම් රිසිට්පත සුරකින්න</strong><span>ඔබගේ බැංකු තහවුරු කිරීම හෝ රිසිට්පත තබාගන්න.</span></div></div>
+            <div class="step"><div class="step-num">3</div><div><strong>අප සමඟ තොරතුරු බෙදාගන්න</strong><span>රිසිට්පත පදනම වෙත යොමු කිරීමට පහත සම්බන්ධතා තොරතුරු එක් කළ හැකිය.</span></div></div>
+          </div>
+          <div class="receipt">
+            <label for="donorName">ඔබගේ නම</label>
+            <input id="donorName" type="text" placeholder="නම ඇතුළත් කරන්න" autocomplete="name" style="width:100%;padding:12px;border:1px solid #d9e3dc;border-radius:10px;font:inherit;font-size:13px;margin-bottom:13px">
+            <label for="donorPhone">ඔබගේ දුරකථන අංකය</label>
+            <input id="donorPhone" type="tel" placeholder="දුරකථන අංකය ඇතුළත් කරන්න" autocomplete="tel" style="width:100%;padding:12px;border:1px solid #d9e3dc;border-radius:10px;font:inherit;font-size:13px;margin-bottom:13px">
+            <label for="donationAmount">දායක වූ මුදල (රු.)</label>
+            <input id="donationAmount" type="number" min="1" step="0.01" placeholder="උදා: 5000" style="width:100%;padding:12px;border:1px solid #d9e3dc;border-radius:10px;font:inherit;font-size:13px;margin-bottom:13px">
+            <label for="receiptFile">ගෙවීම් රිසිට්පත තෝරන්න</label>
+            <input id="receiptFile" type="file" accept="image/*,.pdf">
+            <p id="fileName" aria-live="polite">තවම ගොනුවක් තෝරා නැත.</p>
+            <button class="btn btn-gold" id="sendReceipt" type="button" style="width:100%;margin-top:16px">WhatsApp හරහා රිසිට්පත යවන්න</button>
+            <p class="file-note">බොත්තම ඔබන විට WhatsApp සංවාදය විවෘත වේ. ආරක්ෂක හේතූන් මත වෙබ් අඩවියට තෝරාගත් ගොනුව WhatsApp වෙත ස්වයංක්‍රීයව අමුණන්න බැහැ. WhatsApp විවෘත වූ පසු රිසිට්පත ඔබ විසින් Attach කර Send කරන්න.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="thankyou">
+      <div class="heart">🙏</div>
+      <h2>ඔබට හදපිරි ස්තුතියි!</h2>
+      <p>ඔබගේ කුඩා හෝ විශාල දායකත්වය අපට මහත් ශක්තියකි. අසරණ සතුන් වෙනුවෙන් කරුණාවෙන් ඉදිරිපත් වන ඔබ සැමට විශ්ව බුද්ධ හස්තිරාජ පදනමේ ගෞරවනීය ස්තුතිය පුද කරමු. ඔබගේ යහපත් සිත සහ සහයෝගය අගය කරමු.</p>
+    </section>
+  </main>
+
+  <footer><div class="inner"><strong>විශ්ව බුද්ධ හස්තිරාජ පදනම</strong><br>සතුන්ගේ ජීවිත සුරැකීම අප සැමගේ වගකීමකි.<br>© <span id="year"></span> සියලු හිමිකම් ඇවිරිණි.</div></footer>
+  <div id="toast" role="status" aria-live="polite">පිටපත් කරන ලදී</div>
+  <script>
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    document.querySelectorAll('[data-copy]').forEach(button => {
+      button.addEventListener('click', async () => {
+        const value = button.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(value);
+          toast.textContent = 'පිටපත් කරන ලදී: ' + value;
+        } catch {
+          toast.textContent = 'පිටපත් කිරීම අසාර්ථකයි. අතින් පිටපත් කරන්න: ' + value;
+        }
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+      });
+    });
+    document.getElementById('receiptFile').addEventListener('change', event => {
+      const file = event.target.files[0];
+      document.getElementById('fileName').textContent = file
+        ? 'තෝරාගත් ගොනුව: ' + file.name + ' (' + Math.round(file.size / 1024) + ' KB)'
+        : 'තවම ගොනුවක් තෝරා නැත.';
+    });
+
+    document.getElementById('sendReceipt').addEventListener('click', () => {
+      const name = document.getElementById('donorName').value.trim();
+      const phone = document.getElementById('donorPhone').value.trim();
+      const amount = document.getElementById('donationAmount').value.trim();
+      const file = document.getElementById('receiptFile').files[0];
+
+      if (!name || !phone || !amount || !file) {
+        toast.textContent = 'කරුණාකර නම, දුරකථන අංකය, මුදල සහ රිසිට්පත ඇතුළත් කරන්න.';
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 3500);
+        return;
+      }
+
+      const message = [
+        'විශ්ව බුද්ධ හස්තිරාජ පදනම වෙත දායකත්ව රිසිට්පත',
+        '',
+        'දායකයාගේ නම: ' + name,
+        'දුරකථන අංකය: ' + phone,
+        'දායක වූ මුදල: රු. ' + amount,
+        '',
+        'මගේ බැංකු ගෙවීම් රිසිට්පත මෙම WhatsApp පණිවිඩයට අමුණා එවමි.',
+        'ඔබගේ සේවයට ස්තුතියි.'
+      ].join('\\n');
+
+      const whatsappUrl = 'https://wa.me/94713779686?text=' + encodeURIComponent(message);
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
